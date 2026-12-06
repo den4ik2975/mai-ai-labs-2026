@@ -1,0 +1,5 @@
+implementation,version,MAE,RMSE,CV MAE,lab,task
+sklearn,Базовый,6.802186430597524,14.686923930573418,7.007799465478535,05_gradient_boosting,regression
+sklearn,После CV,5.361997622152625,10.731073975614548,5.848331673213798,05_gradient_boosting,regression
+Свой,Базовый,6.851541261192818,14.691620755974226,,05_gradient_boosting,regression
+Свой,После CV,5.361997622152625,10.731073975614548,,05_gradient_boosting,regression

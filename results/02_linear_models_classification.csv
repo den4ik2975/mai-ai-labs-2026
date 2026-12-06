@@ -1,0 +1,5 @@
+implementation,version,F1 macro,Accuracy,lab,task
+sklearn,Базовый,0.5706745106745107,0.5909090909090909,02_linear_models,classification
+sklearn,После CV,0.7214574314574314,0.7272727272727273,02_linear_models,classification
+Свой,Базовый,0.5706745106745107,0.5909090909090909,02_linear_models,classification
+Свой,После CV,0.7215440115440115,0.7272727272727273,02_linear_models,classification

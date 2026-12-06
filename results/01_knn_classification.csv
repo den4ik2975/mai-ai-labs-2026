@@ -1,0 +1,5 @@
+implementation,version,F1 macro,Accuracy,lab,task
+sklearn,Базовый,0.7006493506493506,0.696969696969697,01_knn,classification
+sklearn,После CV,0.7745817145817144,0.7727272727272727,01_knn,classification
+Свой,Базовый,0.7006493506493506,0.696969696969697,01_knn,classification
+Свой,После CV,0.7745817145817144,0.7727272727272727,01_knn,classification

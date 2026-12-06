@@ -1,0 +1,5 @@
+implementation,version,F1 macro,Accuracy,lab,task
+sklearn,Базовый,0.6180423280423281,0.6212121212121212,03_decision_tree,classification
+sklearn,После CV,0.6235353535353536,0.6212121212121212,03_decision_tree,classification
+Свой,Базовый,0.6139730639730641,0.6212121212121212,03_decision_tree,classification
+Свой,После CV,0.6023809523809524,0.6060606060606061,03_decision_tree,classification

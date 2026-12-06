@@ -1,0 +1,5 @@
+implementation,version,F1 macro,Accuracy,lab,task
+sklearn,Базовый,0.5882854182854182,0.6060606060606061,05_gradient_boosting,classification
+sklearn,После CV,0.6536988936988937,0.6666666666666666,05_gradient_boosting,classification
+Свой,Базовый,0.5620634920634922,0.5757575757575758,05_gradient_boosting,classification
+Свой,После CV,0.6411447811447811,0.6515151515151515,05_gradient_boosting,classification

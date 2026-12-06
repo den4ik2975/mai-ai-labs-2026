@@ -1,0 +1,5 @@
+implementation,version,MAE,RMSE,CV MAE,lab,task
+sklearn,Базовый,7.734082397003745,18.85560149836564,8.150831756283011,03_decision_tree,regression
+sklearn,После CV,5.239276202782987,10.916628388601312,5.396742460442029,03_decision_tree,regression
+Свой,Базовый,8.680555555555554,22.17896768620858,,03_decision_tree,regression
+Свой,После CV,5.239276202782987,10.916628388601312,,03_decision_tree,regression

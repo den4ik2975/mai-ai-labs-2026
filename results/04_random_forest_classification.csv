@@ -1,0 +1,5 @@
+implementation,version,F1 macro,Accuracy,lab,task
+sklearn,Базовый,0.7397065897065895,0.7424242424242424,04_random_forest,classification
+sklearn,После CV,0.8452092352092353,0.8484848484848485,04_random_forest,classification
+Свой,Базовый,0.7872727272727273,0.803030303030303,04_random_forest,classification
+Свой,После CV,0.8368157768157769,0.8333333333333334,04_random_forest,classification

@@ -1,0 +1,5 @@
+implementation,version,MAE,RMSE,CV MAE,lab,task
+sklearn,Базовый,6.617725800744188,11.237638968890815,9.31676877264252,02_linear_models,regression
+sklearn,После CV,6.161862654552585,11.130845662859675,7.084735644083304,02_linear_models,regression
+Свой,Базовый,6.617725800744188,11.237638968890813,,02_linear_models,regression
+Свой,После CV,6.161862654552585,11.130845662859675,,02_linear_models,regression
